@@ -63,7 +63,7 @@ export default function Home() {
             View Projects
           </a>
           <a
-            href="/Nikhil_Sai_Backend_Engineer_Resume"
+            href="/Nikhil_Sai_Backend_Engineer_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-gray-600 px-6 py-2 rounded-xl hover:border-indigo-500"
